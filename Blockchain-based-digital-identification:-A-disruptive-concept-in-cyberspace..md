@@ -16,6 +16,33 @@ _Fluxo de eventos principais do caso de uso da identificação digital_:
 * **Fluxo excepcional de evento 3** o usuário poderá vincular sua monetização por meio de carteiras preexistentes no mercado cripto moedas.
 * **Fluxo excepcional de evento 4** a reputação social, dependera da interação das das diferentes regras de negócios através de contratos inteligentes onde o Blockchain poderia interagir com múltiplas plataformas simultaneamente em nome do usuário. Exemplo, o facebook poderia falar com o Twitter, que poderia falar com o Instagram, que poderia dialogar com qualquer outra por padrão, baseada em livros-razão distribuídos, melhorando a segurança, da internet de valor. 
 1. **Fluxo excepcional de evento 5 ** o proposito deste artigo é continuar as possíveis funcionalidades para o futuro. Assim como ocorreu ideia precursora de um sistema econômico alternativo descentralizada,sem intermediários mas passível de verificação por todos os usuários da rede de nós (peer-to-peer) porem , registrados em um banco de dados distribuídos. Deixando o escopo aberto de modo colaborativo de ideias
+
+
+
+
+_**Referências**_
+ANTONOPOULOS, Andreas M. Mastering Bitcoin: programming the open
+blockchain. 2nd ed. Sebastopol: O’Reilly Media, 2017.
+BURNISKE, Chris; TATAR, Jack. Cryptoassets: the innovative investor’s guide
+to Bitcoin and beyond. New York: McGraw-Hill Professional, 2017.
+BURNISKE, Chris; WHITE, Adam. Bitcoin: ringing the bell for a new asset
+class, 2017. Disponível em: <https://research.ark-invest.com/hubfs/1_Downlo-
+ad_Files_ARK-Invest/White_Papers/Bitcoin-Ringing-The-Bell-For-A-New-
+-Asset-Class.pdf>. Acesso em: 17 março. 2018.
+Booch ,Rumbaugh, Jacobson. UML Guia do usuário . Person Education 2005
+Franco, André Criptomoedas: melhor que dinheiro [livro eletrônico) / André Franco, Vinícius Bazan; prefácio Safiri Felix. - São Paulo : Empiricus, 2018. 206 p.
+Formato: PDF ISBN: 978-85-92581-17-6.
+GLADWELL, Malcolm. O ponto da virada. Rio de Janeiro: Sextante, 2009.
+LÉVY, P. O que é o virtual?.1.ed. São Paulo: Editora 34, 1996. ISBN 85-
+7326-036-X
+LEVY, P. Cibercultura, Instituto Piaget. 1997
+NAKAMOTO, S 2008, ‘Bitcoin: A Peer-to-peer Electronic Cash System’, unpublished manuscript. Available at:<”http://pdos.csail.mit.edu/6.824/papers/bitcoin.pdf”>, accessed 24 November  2017.
+ROGERS, Everett M. Diffusion of innovations. 5th ed. New York: Free
+Pass, 2003.
+
+***
+
+
                       
 
 
