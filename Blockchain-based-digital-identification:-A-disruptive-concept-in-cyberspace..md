@@ -8,7 +8,7 @@ Analisando futuras possibilidades de aplicação, uma ramificação da tecnológ
 3. Identificação digital  autêntica   seria o atributo do não repudio.Propriedade que garante a impossibilidade de negar a autoria em relação a uma transação anteriormente feita;Quanto mais blocos são adicionados à sequência, mais difícil fica de alterar a informação do que indica se o valor envolvido foi atribuído ou não.
 Para cada abstração uma analise de caso de uso foi utilizada,definindo um conjunto de  responsabilidades. Consagrados ( Booch ,Rumbaugh, Jacobson. UML Guia do usuário . Person Education 2005).> 
 <a href="https://imgur.com/iGHMyLW"><img src="https://i.imgur.com/iGHMyLW.png" title="source: imgur.com" /></a>
- # Diagrama de caso de uso Identificação digital -Ferramenta case Astha comminity versão 7.1 version 37. 
+ ###  Diagrama de caso de uso Identificação digital -Ferramenta case Astha comminity versão 7.1 version 37. 
 _Fluxo de eventos principais do caso de uso da identificação digital_:
 * **caso de uso A Identificação digital** é adquirida ,após o usuário realizar cadastro na plataforma. Terá posse de uma chave Privada, e outra publica. Com a sua chave publica ,o usuário utilizará ou não para marcar seu conteúdos digitais. Assinatura digital, só sera validada após de ser inserida bloco de correntes sequenciadas imutáveis transacionais (blockchain_api). Sua chave privada estabelecera autenticidade de conteúdo gerado.
 * **Fluxo excepcional de evento 1**  o usuário, antes de registrar o conteúdo, no livro de registros, o mesmo  solicitara “2FA”7 é uma forma de identificação do usuário ao provedor de serviço, utilizando uma combinação de dois métodos diferentes de autenticação. Telefone celular, ou algo que seja ligado  ou inseparável do usuário.
